@@ -1,0 +1,162 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root{
+  height: 100%;
+  width: 100%;
+}
+
+/* Page background (optional but recommended) */
+body {
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Main Section */
+.create-post-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.create-post-section button {
+    cursor: pointer;
+}
+
+/* Heading */
+.create-post-section h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Card Form */
+.create-post-section form {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* File Input */
+.create-post-section input[type="file"] {
+    padding: 12px;
+    border: 2px dashed #d1d5db;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.create-post-section input[type="file"]:hover {
+    border-color: #6366f1;
+    background: #f5f7ff;
+}
+
+/* Text Input */
+.create-post-section input[type="text"] {
+    padding: 14px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.create-post-section input[type="text"]:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+/* Submit Button */
+.create-post-section button {
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.create-post-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+}
+
+.create-post-section button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 15px rgba(79, 70, 229, 0.25);
+}
+
+/* Mobile Friendly */
+@media (max-width: 480px) {
+    .create-post-section form {
+        padding: 22px;
+    }
+}
+
+/* ===== Feed Section ===== */
+.feed-section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+}
+
+/* ===== Post Card ===== */
+.post-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Post Image ===== */
+.post-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover; /* 🔥 fixes image size issues */
+  display: block;
+}
+
+/* ===== Caption ===== */
+.post-card p {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* ===== Empty State ===== */
+.feed-section h1 {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #555;
+  margin-top: 80px;
+}
